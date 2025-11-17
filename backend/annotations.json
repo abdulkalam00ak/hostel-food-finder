@@ -1,0 +1,32 @@
+{
+  "synonyms": {
+    "maggi": ["noodles", "instant noodles", "2 minute noodles"],
+    "atta": ["wheat flour", "flour", "gehun ka atta"],
+    "dahi": ["yogurt", "curd", "yoghurt"],
+    "dal": ["lentils", "pulses"],
+    "aloo": ["potato", "potatoes"],
+    "pyaz": ["onion", "onions"],
+    "tamatar": ["tomato", "tomatoes"],
+    "dhaniya": ["coriander", "cilantro"],
+    "haldi": ["turmeric"],
+    "jeera": ["cumin", "cumin seeds"],
+    "rai": ["mustard seeds"],
+    "rava": ["semolina", "sooji"],
+    "poha": ["flattened rice", "beaten rice"],
+    "besan": ["gram flour", "chickpea flour"],
+    "methi": ["fenugreek", "fenugreek leaves"],
+    "ghee": ["clarified butter"]
+  },
+  "tags": {
+    "quick": "Recipes that can be made in under 15 minutes",
+    "breakfast": "Morning meal recipes",
+    "protein": "High protein content recipes",
+    "vegetarian": "No meat or eggs",
+    "comfort-food": "Warming, satisfying meals"
+  },
+  "notes": {
+    "hostel_tips": "Always keep maggi, eggs, and bread stocked for emergency meals",
+    "storage": "Onions, potatoes, and dry spices don't need refrigeration",
+    "budget": "Dal and rice are the most economical protein sources"
+  }
+}

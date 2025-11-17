@@ -1,0 +1,299 @@
+[
+  {
+    "title": "Quick Maggi Masala",
+    "ingredients": ["maggi", "water", "vegetables", "masala packet"],
+    "time_minutes": 5,
+    "serves": 1,
+    "steps": [
+      "Boil 1.5 cups water in a pan",
+      "Add maggi and masala packet",
+      "Add chopped vegetables if available",
+      "Cook for 2 minutes stirring occasionally",
+      "Serve hot"
+    ],
+    "tags": ["quick", "easy", "vegetarian", "hostel-favorite"]
+  },
+  {
+    "title": "Bread Omelette",
+    "ingredients": ["bread", "egg", "onion", "salt", "oil"],
+    "time_minutes": 10,
+    "serves": 1,
+    "steps": [
+      "Beat 2 eggs in a bowl",
+      "Add chopped onions and salt",
+      "Heat oil in a pan",
+      "Pour egg mixture and place bread slices on top",
+      "Flip after 2 minutes and cook until done",
+      "Serve with ketchup"
+    ],
+    "tags": ["breakfast", "protein", "quick"]
+  },
+  {
+    "title": "Egg Fried Rice",
+    "ingredients": ["rice", "egg", "soy sauce", "vegetables", "oil"],
+    "time_minutes": 15,
+    "serves": 2,
+    "steps": [
+      "Use leftover or freshly cooked rice",
+      "Heat oil in a pan, scramble eggs and set aside",
+      "Stir fry vegetables in the same pan",
+      "Add rice and soy sauce",
+      "Mix in scrambled eggs",
+      "Serve hot"
+    ],
+    "tags": ["one-pot", "filling", "lunch"]
+  },
+  {
+    "title": "Dal Khichdi",
+    "ingredients": ["rice", "dal", "turmeric", "salt", "ghee"],
+    "time_minutes": 25,
+    "serves": 2,
+    "steps": [
+      "Wash rice and dal together",
+      "Pressure cook with 3 cups water, salt and turmeric",
+      "Cook for 3-4 whistles",
+      "Mash slightly and add ghee on top",
+      "Serve with pickle or curd"
+    ],
+    "tags": ["comfort-food", "healthy", "vegetarian"]
+  },
+  {
+    "title": "Aloo Paratha",
+    "ingredients": ["atta", "potato", "onion", "spices", "oil"],
+    "time_minutes": 30,
+    "serves": 2,
+    "steps": [
+      "Boil and mash potatoes",
+      "Mix with chopped onions and spices",
+      "Knead atta with water to make dough",
+      "Roll out dough, place potato filling, seal and roll again",
+      "Cook on tawa with oil until golden",
+      "Serve with curd or pickle"
+    ],
+    "tags": ["breakfast", "filling", "north-indian"]
+  },
+  {
+    "title": "Poha",
+    "ingredients": ["poha", "onion", "peanuts", "turmeric", "mustard seeds"],
+    "time_minutes": 15,
+    "serves": 2,
+    "steps": [
+      "Wash poha and drain well",
+      "Heat oil, add mustard seeds and peanuts",
+      "Add onions and turmeric",
+      "Mix in poha, salt and cook for 2 minutes",
+      "Garnish with lemon and coriander",
+      "Serve hot"
+    ],
+    "tags": ["breakfast", "light", "vegetarian"]
+  },
+  {
+    "title": "Pasta in Red Sauce",
+    "ingredients": ["pasta", "tomato", "garlic", "oregano", "cheese"],
+    "time_minutes": 20,
+    "serves": 2,
+    "steps": [
+      "Boil pasta until al dente",
+      "Blend tomatoes to make puree",
+      "Heat oil, saute garlic",
+      "Add tomato puree, salt, oregano",
+      "Mix in cooked pasta",
+      "Top with grated cheese",
+      "Serve hot"
+    ],
+    "tags": ["italian", "dinner", "vegetarian"]
+  },
+  {
+    "title": "Upma",
+    "ingredients": ["rava", "onion", "mustard seeds", "curry leaves", "vegetables"],
+    "time_minutes": 15,
+    "serves": 2,
+    "steps": [
+      "Roast rava until aromatic",
+      "Heat oil, add mustard seeds",
+      "Add onions, curry leaves, vegetables",
+      "Add 2 cups water and bring to boil",
+      "Add roasted rava slowly while stirring",
+      "Cook until water is absorbed",
+      "Serve hot with chutney"
+    ],
+    "tags": ["south-indian", "breakfast", "quick"]
+  },
+  {
+    "title": "Curd Rice",
+    "ingredients": ["rice", "curd", "cucumber", "mustard seeds", "curry leaves"],
+    "time_minutes": 10,
+    "serves": 2,
+    "steps": [
+      "Cook rice and let it cool slightly",
+      "Mix rice with fresh curd",
+      "Add chopped cucumber and salt",
+      "Temper mustard seeds and curry leaves in oil",
+      "Pour tempering over curd rice",
+      "Serve chilled"
+    ],
+    "tags": ["cooling", "easy", "south-indian"]
+  },
+  {
+    "title": "Vegetable Sandwich",
+    "ingredients": ["bread", "cucumber", "tomato", "butter", "chutney"],
+    "time_minutes": 10,
+    "serves": 1,
+    "steps": [
+      "Apply butter and chutney on bread slices",
+      "Layer with cucumber and tomato slices",
+      "Sprinkle salt and pepper",
+      "Cover with another bread slice",
+      "Grill or toast if desired",
+      "Cut and serve"
+    ],
+    "tags": ["snack", "quick", "vegetarian"]
+  },
+  {
+    "title": "Dosa",
+    "ingredients": ["dosa batter", "oil", "potato", "onion", "mustard seeds"],
+    "time_minutes": 20,
+    "serves": 2,
+    "steps": [
+      "For masala: saute onions, add boiled mashed potatoes",
+      "Heat dosa tawa well",
+      "Pour batter and spread in circular motion",
+      "Drizzle oil on edges",
+      "Add potato masala in center",
+      "Fold and serve with chutney and sambar"
+    ],
+    "tags": ["south-indian", "breakfast", "traditional"]
+  },
+  {
+    "title": "Paneer Bhurji",
+    "ingredients": ["paneer", "onion", "tomato", "spices", "oil"],
+    "time_minutes": 15,
+    "serves": 2,
+    "steps": [
+      "Crumble paneer into small pieces",
+      "Heat oil, saute onions until golden",
+      "Add tomatoes and spices",
+      "Add crumbled paneer",
+      "Cook for 5 minutes",
+      "Serve with roti or bread"
+    ],
+    "tags": ["protein", "vegetarian", "north-indian"]
+  },
+  {
+    "title": "Oats Porridge",
+    "ingredients": ["oats", "milk", "sugar", "dry fruits", "banana"],
+    "time_minutes": 10,
+    "serves": 1,
+    "steps": [
+      "Boil milk in a pan",
+      "Add oats and cook for 5 minutes",
+      "Add sugar to taste",
+      "Top with chopped dry fruits and banana",
+      "Serve warm"
+    ],
+    "tags": ["breakfast", "healthy", "quick"]
+  },
+  {
+    "title": "Rajma Chawal",
+    "ingredients": ["rajma", "rice", "onion", "tomato", "spices"],
+    "time_minutes": 40,
+    "serves": 3,
+    "steps": [
+      "Soak rajma overnight, pressure cook until soft",
+      "Saute onions and tomatoes with spices",
+      "Add cooked rajma and simmer",
+      "Cook rice separately",
+      "Serve rajma over rice"
+    ],
+    "tags": ["comfort-food", "protein", "north-indian"]
+  },
+  {
+    "title": "Vegetable Pulao",
+    "ingredients": ["rice", "vegetables", "ghee", "whole spices", "onion"],
+    "time_minutes": 25,
+    "serves": 3,
+    "steps": [
+      "Heat ghee, add whole spices",
+      "Add sliced onions and vegetables",
+      "Add washed rice and saute",
+      "Add water (1:2 ratio) and salt",
+      "Cook until rice is done",
+      "Serve with raita"
+    ],
+    "tags": ["one-pot", "vegetarian", "lunch"]
+  },
+  {
+    "title": "Besan Chilla",
+    "ingredients": ["besan", "onion", "tomato", "spices", "oil"],
+    "time_minutes": 15,
+    "serves": 2,
+    "steps": [
+      "Mix besan with water to make batter",
+      "Add chopped onions, tomatoes, and spices",
+      "Heat oil on tawa",
+      "Pour batter and spread thin",
+      "Cook both sides until golden",
+      "Serve with chutney"
+    ],
+    "tags": ["breakfast", "protein", "gluten-free"]
+  },
+  {
+    "title": "Aloo Tikki",
+    "ingredients": ["potato", "bread crumbs", "spices", "coriander", "oil"],
+    "time_minutes": 20,
+    "serves": 4,
+    "steps": [
+      "Boil and mash potatoes",
+      "Mix with spices and coriander",
+      "Shape into flat patties",
+      "Coat with bread crumbs",
+      "Shallow fry until crispy",
+      "Serve with chutney"
+    ],
+    "tags": ["snack", "street-food", "vegetarian"]
+  },
+  {
+    "title": "Tomato Soup",
+    "ingredients": ["tomato", "onion", "garlic", "cream", "bread"],
+    "time_minutes": 20,
+    "serves": 2,
+    "steps": [
+      "Boil tomatoes until soft",
+      "Blend with onion and garlic",
+      "Strain the mixture",
+      "Heat and add salt, pepper",
+      "Add a dash of cream",
+      "Serve hot with bread croutons"
+    ],
+    "tags": ["soup", "light", "comfort-food"]
+  },
+  {
+    "title": "Methi Thepla",
+    "ingredients": ["atta", "methi leaves", "spices", "curd", "oil"],
+    "time_minutes": 25,
+    "serves": 3,
+    "steps": [
+      "Mix atta with chopped methi leaves",
+      "Add curd, spices and knead dough",
+      "Roll into thin circles",
+      "Cook on tawa with oil",
+      "Serve with pickle or curd"
+    ],
+    "tags": ["gujarati", "breakfast", "travel-friendly"]
+  },
+  {
+    "title": "Moong Dal Tadka",
+    "ingredients": ["moong dal", "onion", "tomato", "ghee", "cumin"],
+    "time_minutes": 30,
+    "serves": 3,
+    "steps": [
+      "Pressure cook moong dal with turmeric",
+      "Heat ghee, add cumin seeds",
+      "Saute onions and tomatoes",
+      "Add cooked dal and mix well",
+      "Simmer for 5 minutes",
+      "Serve with rice or roti"
+    ],
+    "tags": ["dal", "protein", "everyday"]
+  }
+]
